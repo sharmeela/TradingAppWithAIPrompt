@@ -3,7 +3,6 @@ frontend/.next
 backend/dist
 # local env files
 .env*.local
-.env
 
 # vercel
 .vercel
@@ -12,3 +11,7 @@ backend/dist
 *.tsbuildinfo
 next-env.d.ts
 temp_auto_push.batcd
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
